@@ -1,0 +1,31 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing:  border-box;
+}
+.Heading{
+    margin-bottom: 50px;
+}
+
+.container{
+    padding: 20px;
+}
+
+.post-list-container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-item{
+    background: rgb(75, 11, 102);
+    padding: 10px;
+    border: 2px solid rgb(243, 89, 166);
+}
+.post-item h3{
+  color: rgb(46, 244, 56);  
+  font-size: 20px;
+}
+.post-item p{
+    color: white;
+}
